@@ -410,7 +410,7 @@
  - `--retry-all-errors`: [Retry on any and all errors](usingcurl/downloads/retry.md#retry-on-any-and-all-errors)
  - `--retry-connrefused`: [Connection refused](usingcurl/downloads/retry.md#connection-refused)
  - `--retry-delay`: [Tweak your retries](usingcurl/downloads/retry.md#tweak-your-retries)
- - `--retry-max-time`: [Tweak your retries](usingcurl/downloads/retry.md#tweak-your-retries), [Maximum time allowed to spend](usingcurl/timeouts.md#maximum-time-allowed-to-spend)
+ - `--retry-max-time`: [Tweak your retries](usingcurl/downloads/retry.md#tweak-your-retries)
  - RFC 1436: [GOPHER](protocols/curl.md#gopher)
  - RFC 1738: [FILE](protocols/curl.md#file), [multicwd](ftp/traversedir.md#multicwd)
  - RFC 1939: [POP3](protocols/curl.md#pop3)
