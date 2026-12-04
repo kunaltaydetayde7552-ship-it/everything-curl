@@ -89,6 +89,7 @@
 --retry-delay
 --retry-max-time
 --show-error
+--sigalgs
 --silent
 --skip-existing
 --socks4

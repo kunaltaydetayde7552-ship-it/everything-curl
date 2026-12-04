@@ -10,6 +10,7 @@ tamper proof and guarantees server authenticity, based on strong public key
 cryptography and digital signatures.
 
 * [Ciphers](tls/ciphers.md)
+* [Signature algorithms](tls/sigalgs.md)
 * [Enable TLS](tls/enable.md)
 * [TLS versions](tls/versions.md)
 * [Verifying server certificates](tls/verify.md)

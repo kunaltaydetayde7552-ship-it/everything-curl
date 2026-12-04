@@ -138,6 +138,7 @@
     * [haproxy](usingcurl/proxies/haproxy.md)
   * [TLS](usingcurl/tls.md)
     * [Ciphers](usingcurl/tls/ciphers.md)
+    * [Signature algorithms](usingcurl/tls/sigalgs.md)
     * [Enable TLS](usingcurl/tls/enable.md)
     * [TLS versions](usingcurl/tls/versions.md)
     * [Verifying server certificates](usingcurl/tls/verify.md)
